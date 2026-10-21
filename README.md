@@ -11,7 +11,7 @@ Data scientist finishing an MSc in Data Science and its Applications at the Univ
  
 | Project | What it is |
 |---|---|
-| [uk-sme-ai-cyber-capabilities](https://github.com/ib-frida/uk-sme-ai-cyber-capabilities) | MSc dissertation: AI adoption and cyber capability in UK SMEs, using ONS and DSIT survey data. *(Add this row once the repo has code and a README.)* |
+| [uk-sme-ai-cyber-capabilities](https://github.com/ib-frida/uk-sme-ai-cyber-capabilities) | MSc dissertation: AI adoption and cyber capability in UK SMEs, using ONS and DSIT survey data. |
 | [Gender_Inequality_Project](https://github.com/ib-frida/Gender_Inequality_Project) | Gender Inequality Index, 1990-2021: cleaning, EDA, regional trends and interactive maps. |
 | [Health-and-Economics-Indicators](https://github.com/ib-frida/Health-and-Economics-Indicators) | Indicator analysis from the UPEACE Monitoring & Evaluation course. |
 | [Project_Quitting_Rate](https://github.com/ib-frida/Project_Quitting_Rate) | Team machine learning project, BEDU Data Science Diploma. |
