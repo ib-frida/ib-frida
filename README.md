@@ -1,17 +1,30 @@
-<h1 align="center">Hi 👋, I'm Frida</h1>
-<h3 align="center">An aspiring data analyst from México 🇲🇽</h3>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ib-frida" alt="ib-frida" /></a> </p>
-
-- 🌱 I’m currently learning **at DataCamp and BEDU**
-
-- 💬 Ask me about **Marketing, Gender studies, Technology**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/fridaibarra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="fridaibarra" height="30" width="40" /></a>
-<a href="https://instagram.com/ib.frida" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ib.frida" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+# Hi, I'm Frida 👋
+ 
+Data scientist finishing an MSc in Data Science and its Applications at the University of Essex (British Council Women in STEM Scholar). For four years I have built and checked multi-country indicator systems for development organisations, mostly in Latin America. I work in Spanish and English, and in Portuguese and French.
+ 
+## What I work on
+ 
+- **Indicator quality and comparability:** checking that a comparison measures what its label says before it drives a conclusion.
+- **Multi-source data pipelines** in Python and SQL, reproducible and under version control.
+- **From analysis to decision:** policy briefs, dashboards and reports for non-technical readers.
+## Selected work
+ 
+| Project | What it is |
+|---|---|
+| [uk-sme-ai-cyber-capabilities](https://github.com/ib-frida/uk-sme-ai-cyber-capabilities) | MSc dissertation: AI adoption and cyber capability in UK SMEs, using ONS and DSIT survey data. *(Add this row once the repo has code and a README.)* |
+| [Gender_Inequality_Project](https://github.com/ib-frida/Gender_Inequality_Project) | Gender Inequality Index, 1990-2021: cleaning, EDA, regional trends and interactive maps. |
+| [Health-and-Economics-Indicators](https://github.com/ib-frida/Health-and-Economics-Indicators) | Indicator analysis from the UPEACE Monitoring & Evaluation course. |
+| [Project_Quitting_Rate](https://github.com/ib-frida/Project_Quitting_Rate) | Team machine learning project, BEDU Data Science Diploma. |
+ 
+## Stack
+ 
+Python (pandas, NumPy, SciPy, scikit-learn, Matplotlib, Seaborn) · SQL · R · Git · Jupyter · Power BI · Tableau · Excel
+ 
+## Background
+ 
+- **Equal Measures 2030:** pipeline for 100+ gender equity indicators across 8 countries; policy briefs and a Global Voices article on digital education in Chiapas.
+- **Laboratoria:** admissions pipeline for 4,000+ applicants across 11 Latin American countries.
+- **Technolochicas:** impact measurement framework and tracking for a STEM programme for girls in Chiapas.
+## Contact
+ 
+[LinkedIn](https://linkedin.com/in/fridaibarra)
