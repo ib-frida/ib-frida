@@ -6,7 +6,7 @@ I hold an MSc in Data Science and its Applications from the University of Essex 
 
 <p>
   <a href="https://fridaibarra.me/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-readme"><img src="img/portfolio.svg" height="44" alt="See my portfolio"></a>
-  <a href="https://fridaibarra.me/linkedin?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-readme"><img src="img/linkedin.svg" height="44" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/fridaibarra?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-readme"><img src="img/linkedin.svg" height="44" alt="LinkedIn"></a>
 </p>
 
 ## Selected work
