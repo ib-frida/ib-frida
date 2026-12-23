@@ -4,7 +4,10 @@ I am a data scientist working on social programmes, gender and education. I use 
 
 I hold an MSc in Data Science and its Applications from the University of Essex (Merit, British Council Women in STEM Scholar), and I was a Storytelling with Gender Data Fellow at Equal Measures 2030.
 
-[Website](https://fridaibarra.me) · [LinkedIn](https://linkedin.com/in/fridaibarra)
+<p>
+  <a href="https://fridaibarra.me/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-readme"><img src="img/portfolio.svg" height="44" alt="See my portfolio"></a>
+  <a href="https://www.linkedin.com/in/fridaibarra"><img src="img/linkedin.svg" height="44" alt="LinkedIn"></a>
+</p>
 
 ## Selected work
 
