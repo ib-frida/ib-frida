@@ -24,6 +24,7 @@ Data scientist in Mexico, with an MSc in Data Science and its Applications from 
 | Work | Question | What I found |
 |---|---|---|
 | [MSc dissertation](https://fridaibarra.me/dissertation.html?utm_source=github&utm_medium=referral&utm_campaign=github-readme) ([code](https://github.com/ib-frida/uk-sme-ai-cyber-capabilities)) | How do small UK firms combine AI with cyber security? | Among micro firms using or considering AI, 78.5% report no AI-specific cyber practices, against 34.3% of large firms. |
+| [Poverty targeting in Mexico](https://github.com/ib-frida/Poverty-Targeting-Mexico) | Which poor households would a public score miss? | In a simulation, AMAI's score leaves out 43.3% of poor people. Adding household size and refitting cuts that to 35.0%. Built with AI assistance. |
 | Research paper | In progress | Details to follow. |
 
 
