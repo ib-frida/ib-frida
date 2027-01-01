@@ -18,19 +18,6 @@ Data scientist in Mexico, with an MSc in Data Science and its Applications from 
 | Admissions bot, Laboratoria | Digital product | Cut replies to applicants from 24 hours to under a minute. Used for 10,000+ applicants. |
 | [My portfolio](https://github.com/ib-frida/ib-frida.github.io) | Digital product | Plain HTML and CSS, with visit counts without cookies. |
 
-I built the artist's website, the job search agent and my portfolio with AI assistance.
-
-**Building now:** a survey agent. Ask a survey dataset a question and get a checked report. It is designed so the AI sees totals, not individual answers.
-
-```mermaid
-flowchart LR
-  Q[Your question] --> A[AI writes code]
-  A --> G[Guard runs it on your laptop]
-  D[(Your data)] --> G
-  G -->|totals only| A
-  G --> C[Checks]
-  C --> R[Report with limits]
-```
 
 ## Research
 
