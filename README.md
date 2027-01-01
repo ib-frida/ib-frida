@@ -26,7 +26,6 @@ Data scientist in Mexico, with an MSc in Data Science and its Applications from 
 | [MSc dissertation](https://fridaibarra.me/dissertation.html?utm_source=github&utm_medium=referral&utm_campaign=github-readme) ([code](https://github.com/ib-frida/uk-sme-ai-cyber-capabilities)) | How do small UK firms combine AI with cyber security? | Among micro firms using or considering AI, 78.5% report no AI-specific cyber practices, against 34.3% of large firms. |
 | Research paper | In progress | Details to follow. |
 
-The dissertation uses published totals, so it cannot show causes or links within a firm.
 
 ## Experience
 
